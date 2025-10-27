@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  nginx:
+    image: nginx:1.18
+    ports:
+      - "8444:443"
+    volumes:
+      - ./src:/var/www/zadanie3
+      - ./.docker/nginx/conf.d:/etc/nginx/conf.d
+      - ./.docker/nginx/certs:/etc/nginx/certs
+    depends_on:
+      - php
+      - workerman
+
+  php:
+    build: ./.docker/php
+    working_dir: /var/www/zadanie3
+    volumes:
+      - ./src:/var/www/zadanie3
+    
+  workerman:
+    build:
+      context: ./.docker/workerman
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/usr/src/zadanie3
+    ports:
+      - "8282:8282"
+    depends_on:
+      - php

@@ -1,0 +1,1286 @@
+2024-04-08 14:58:50 pid:1490 Workerman[wsserver.php] start in DEBUG mode
+2024-04-08 15:02:36 pid:1546 Workerman[wsserver.php] start in DEBUG mode
+2024-04-08 15:03:15 pid:1546 Workerman[wsserver.php] stopping ...
+2024-04-08 15:03:15 pid:1546 Workerman[wsserver.php] has been stopped
+2024-04-08 15:07:25 pid:1147 Workerman[wsserver.php] start in DEBUG mode
+2024-04-08 15:12:09 pid:1141 Workerman[wsserver.php] start in DEBUG mode
+2024-04-08 15:12:36 pid:1141 Workerman[wsserver.php] stopping ...
+2024-04-08 15:12:36 pid:1141 Workerman[wsserver.php] has been stopped
+2024-04-08 15:13:57 pid:560 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-11 12:55:22 pid:27980 Workerman[wsserver.php] start in DEBUG mode
+2024-04-11 12:55:37 pid:661 Workerman[wsserver.php] stopping ...
+2024-04-11 12:55:37 pid:661 Workerman[wsserver.php] has been stopped
+2024-04-11 12:56:02 pid:1141 Workerman[wsserver.php] start in DEBUG mode
+2024-04-11 12:56:14 pid:1141 Workerman[wsserver.php] stopping ...
+2024-04-11 12:56:14 pid:1141 Workerman[wsserver.php] has been stopped
+2024-04-13 20:09:45 pid:11148 Workerman[wsserver.php] start in DEBUG mode
+2024-04-13 20:10:22 pid:11148 Workerman[wsserver.php] stopping ...
+2024-04-13 20:10:22 pid:11148 Workerman[wsserver.php] has been stopped
+2024-04-13 20:10:23 pid:11150 Workerman[wsserver.php] start in DEBUG mode
+2024-04-13 20:24:27 pid:11150 Workerman[wsserver.php] stopping ...
+2024-04-13 20:24:27 pid:11150 Workerman[wsserver.php] has been stopped
+2024-04-15 12:03:44 pid:18414 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:05:15 pid:18414 Workerman[wsserver.php] stopping ...
+2024-04-15 12:05:15 pid:18414 Workerman[wsserver.php] has been stopped
+2024-04-15 12:05:16 pid:18418 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:06:02 pid:18418 Workerman[wsserver.php] stopping ...
+2024-04-15 12:06:02 pid:18418 Workerman[wsserver.php] has been stopped
+2024-04-15 12:06:03 pid:18422 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:08:17 pid:18422 Workerman[wsserver.php] stopping ...
+2024-04-15 12:08:17 pid:18422 Workerman[wsserver.php] has been stopped
+2024-04-15 12:10:37 pid:18478 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:13:02 pid:18478 Workerman[wsserver.php] stopping ...
+2024-04-15 12:13:02 pid:18478 Workerman[wsserver.php] has been stopped
+2024-04-15 12:13:03 pid:18483 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:13:36 pid:18483 Workerman[wsserver.php] stopping ...
+2024-04-15 12:13:36 pid:18483 Workerman[wsserver.php] has been stopped
+2024-04-15 12:15:28 pid:18492 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:16:36 pid:18492 Workerman[wsserver.php] stopping ...
+2024-04-15 12:16:36 pid:18492 Workerman[wsserver.php] has been stopped
+2024-04-15 12:18:17 pid:18512 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:23:52 pid:18512 Workerman[wsserver.php] stopping ...
+2024-04-15 12:23:52 pid:18512 Workerman[wsserver.php] has been stopped
+2024-04-15 12:23:54 pid:18532 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 12:35:08 pid:18532 Workerman[wsserver.php] stopping ...
+2024-04-15 12:35:08 pid:18532 Workerman[wsserver.php] has been stopped
+2024-04-15 14:59:50 pid:19246 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:13:24 pid:19246 Workerman[wsserver.php] stopping ...
+2024-04-15 15:13:24 pid:19246 Workerman[wsserver.php] has been stopped
+2024-04-15 15:13:25 pid:19314 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:13:38 pid:19314 Workerman[wsserver.php] stopping ...
+2024-04-15 15:13:38 pid:19314 Workerman[wsserver.php] has been stopped
+2024-04-15 15:30:33 pid:19364 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:35:38 pid:19364 Workerman[wsserver.php] stopping ...
+2024-04-15 15:35:38 pid:19364 Workerman[wsserver.php] has been stopped
+2024-04-15 15:35:38 pid:19374 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:35:49 pid:19374 Workerman[wsserver.php] stopping ...
+2024-04-15 15:35:49 pid:19374 Workerman[wsserver.php] has been stopped
+2024-04-15 15:35:50 pid:19377 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:35:57 pid:19377 Workerman[wsserver.php] stopping ...
+2024-04-15 15:35:57 pid:19377 Workerman[wsserver.php] has been stopped
+2024-04-15 15:35:59 pid:19381 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:38:13 pid:19381 Workerman[wsserver.php] stopping ...
+2024-04-15 15:38:13 pid:19381 Workerman[wsserver.php] has been stopped
+2024-04-15 15:38:16 pid:19385 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:38:23 pid:19385 Workerman[wsserver.php] stopping ...
+2024-04-15 15:38:23 pid:19385 Workerman[wsserver.php] has been stopped
+2024-04-15 15:38:28 pid:19388 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:40:57 pid:19388 Workerman[wsserver.php] stopping ...
+2024-04-15 15:40:57 pid:19388 Workerman[wsserver.php] has been stopped
+2024-04-15 15:42:42 pid:19445 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:43:09 pid:19445 Workerman[wsserver.php] stopping ...
+2024-04-15 15:43:09 pid:19445 Workerman[wsserver.php] has been stopped
+2024-04-15 15:44:43 pid:19449 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:53:47 pid:19449 Workerman[wsserver.php] stopping ...
+2024-04-15 15:53:47 pid:19449 Workerman[wsserver.php] has been stopped
+2024-04-15 15:53:48 pid:19490 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 15:54:15 pid:19490 Workerman[wsserver.php] stopping ...
+2024-04-15 15:54:15 pid:19490 Workerman[wsserver.php] has been stopped
+2024-04-15 15:54:16 pid:19495 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:27:50 pid:19495 Workerman[wsserver.php] stopping ...
+2024-04-15 16:27:50 pid:19495 Workerman[wsserver.php] has been stopped
+2024-04-15 16:31:19 pid:19585 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:32:06 pid:19585 Workerman[wsserver.php] stopping ...
+2024-04-15 16:32:06 pid:19585 Workerman[wsserver.php] has been stopped
+2024-04-15 16:33:36 pid:19590 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:33:41 pid:19590 Workerman[wsserver.php] stopping ...
+2024-04-15 16:33:41 pid:19590 Workerman[wsserver.php] has been stopped
+2024-04-15 16:33:57 pid:19595 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:34:01 pid:19595 Workerman[wsserver.php] stopping ...
+2024-04-15 16:34:01 pid:19595 Workerman[wsserver.php] has been stopped
+2024-04-15 16:47:37 pid:19668 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:48:12 pid:19668 Workerman[wsserver.php] stopping ...
+2024-04-15 16:48:12 pid:19668 Workerman[wsserver.php] has been stopped
+2024-04-15 16:48:53 pid:19673 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:51:58 pid:19673 Workerman[wsserver.php] stopping ...
+2024-04-15 16:51:58 pid:19673 Workerman[wsserver.php] has been stopped
+2024-04-15 16:51:59 pid:19680 Workerman[wsserver.php] start in DEBUG mode
+2024-04-15 16:52:42 pid:19680 Workerman[wsserver.php] stopping ...
+2024-04-15 16:52:42 pid:19680 Workerman[wsserver.php] has been stopped
+2024-04-16 15:00:36 pid:23604 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:00:48 pid:23604 Workerman[wsserver.php] stopping ...
+2024-04-16 15:00:48 pid:23604 Workerman[wsserver.php] has been stopped
+2024-04-16 15:02:30 pid:23606 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:10:48 pid:23606 Workerman[wsserver.php] stopping ...
+2024-04-16 15:10:48 pid:23606 Workerman[wsserver.php] has been stopped
+2024-04-16 15:10:48 pid:23662 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:11:05 pid:23662 Workerman[wsserver.php] stopping ...
+2024-04-16 15:11:05 pid:23662 Workerman[wsserver.php] has been stopped
+2024-04-16 15:11:06 pid:23665 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:18:30 pid:23665 Workerman[wsserver.php] stopping ...
+2024-04-16 15:18:30 pid:23665 Workerman[wsserver.php] has been stopped
+2024-04-16 15:18:31 pid:23677 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:18:49 pid:23677 Workerman[wsserver.php] stopping ...
+2024-04-16 15:18:49 pid:23677 Workerman[wsserver.php] has been stopped
+2024-04-16 15:34:39 pid:23718 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:34:52 pid:23718 Workerman[wsserver.php] stopping ...
+2024-04-16 15:34:52 pid:23718 Workerman[wsserver.php] has been stopped
+2024-04-16 15:36:04 pid:23723 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 15:51:55 pid:23723 Workerman[wsserver.php] stopping ...
+2024-04-16 15:51:55 pid:23723 Workerman[wsserver.php] has been stopped
+2024-04-16 15:57:53 pid:23791 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:00:21 pid:23792 TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:94
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(94): json_decode()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(60): updateGame()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(2579): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Worker->acceptConnection()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(100): Workerman\Worker::runAll()
+#9 {main}
+2024-04-16 16:00:21 pid:23791 worker[none:23792] exit with status 64000
+2024-04-16 16:00:29 pid:23791 Workerman[wsserver.php] stopping ...
+2024-04-16 16:00:29 pid:23791 Workerman[wsserver.php] has been stopped
+2024-04-16 16:00:30 pid:23807 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:00:36 pid:23808 TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:94
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(94): json_decode()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(60): updateGame()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(2579): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Worker->acceptConnection()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(100): Workerman\Worker::runAll()
+#9 {main}
+2024-04-16 16:00:36 pid:23807 worker[none:23808] exit with status 64000
+2024-04-16 16:00:38 pid:23807 Workerman[wsserver.php] stopping ...
+2024-04-16 16:00:38 pid:23807 Workerman[wsserver.php] has been stopped
+2024-04-16 16:01:47 pid:23812 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:01:53 pid:23812 Workerman[wsserver.php] stopping ...
+2024-04-16 16:01:53 pid:23812 Workerman[wsserver.php] has been stopped
+2024-04-16 16:12:09 pid:23872 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:12:18 pid:23872 Workerman[wsserver.php] stopping ...
+2024-04-16 16:12:18 pid:23872 Workerman[wsserver.php] has been stopped
+2024-04-16 16:15:45 pid:23886 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:15:51 pid:23886 Workerman[wsserver.php] stopping ...
+2024-04-16 16:15:51 pid:23886 Workerman[wsserver.php] has been stopped
+2024-04-16 16:15:54 pid:23889 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:15:57 pid:23889 Workerman[wsserver.php] stopping ...
+2024-04-16 16:15:57 pid:23889 Workerman[wsserver.php] has been stopped
+2024-04-16 16:16:46 pid:23892 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:16:49 pid:23892 Workerman[wsserver.php] stopping ...
+2024-04-16 16:16:49 pid:23892 Workerman[wsserver.php] has been stopped
+2024-04-16 16:17:03 pid:23899 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:17:07 pid:23899 Workerman[wsserver.php] stopping ...
+2024-04-16 16:17:07 pid:23899 Workerman[wsserver.php] has been stopped
+2024-04-16 16:20:29 pid:23907 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:20:34 pid:23907 Workerman[wsserver.php] stopping ...
+2024-04-16 16:20:34 pid:23907 Workerman[wsserver.php] has been stopped
+2024-04-16 16:52:08 pid:23988 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:52:25 pid:23988 Workerman[wsserver.php] stopping ...
+2024-04-16 16:52:25 pid:23988 Workerman[wsserver.php] has been stopped
+2024-04-16 16:55:50 pid:23993 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:56:07 pid:23993 Workerman[wsserver.php] stopping ...
+2024-04-16 16:56:07 pid:23993 Workerman[wsserver.php] has been stopped
+2024-04-16 16:56:28 pid:23998 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 16:58:19 pid:23998 Workerman[wsserver.php] stopping ...
+2024-04-16 16:58:19 pid:23998 Workerman[wsserver.php] has been stopped
+2024-04-16 16:58:20 pid:24007 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 17:00:42 pid:24007 Workerman[wsserver.php] stopping ...
+2024-04-16 17:00:42 pid:24007 Workerman[wsserver.php] has been stopped
+2024-04-16 17:01:04 pid:24011 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 17:01:17 pid:24011 Workerman[wsserver.php] stopping ...
+2024-04-16 17:01:17 pid:24011 Workerman[wsserver.php] has been stopped
+2024-04-16 17:02:15 pid:24015 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 17:02:21 pid:24015 Workerman[wsserver.php] stopping ...
+2024-04-16 17:02:21 pid:24015 Workerman[wsserver.php] has been stopped
+2024-04-16 17:05:28 pid:24019 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 17:05:52 pid:24019 Workerman[wsserver.php] stopping ...
+2024-04-16 17:05:52 pid:24019 Workerman[wsserver.php] has been stopped
+2024-04-16 18:18:55 pid:24391 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:19:09 pid:24391 Workerman[wsserver.php] stopping ...
+2024-04-16 18:19:09 pid:24391 Workerman[wsserver.php] has been stopped
+2024-04-16 18:19:25 pid:24393 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:20:20 pid:24393 Workerman[wsserver.php] stopping ...
+2024-04-16 18:20:20 pid:24393 Workerman[wsserver.php] has been stopped
+2024-04-16 18:21:03 pid:24396 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:22:50 pid:24396 Workerman[wsserver.php] stopping ...
+2024-04-16 18:22:50 pid:24396 Workerman[wsserver.php] has been stopped
+2024-04-16 18:22:50 pid:24402 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:23:01 pid:24402 Workerman[wsserver.php] stopping ...
+2024-04-16 18:23:01 pid:24402 Workerman[wsserver.php] has been stopped
+2024-04-16 18:23:03 pid:24404 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:24:24 pid:24404 Workerman[wsserver.php] stopping ...
+2024-04-16 18:24:24 pid:24404 Workerman[wsserver.php] has been stopped
+2024-04-16 18:28:20 pid:24416 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:28:26 pid:24416 Workerman[wsserver.php] stopping ...
+2024-04-16 18:28:26 pid:24416 Workerman[wsserver.php] has been stopped
+2024-04-16 18:28:28 pid:24418 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 18:38:14 pid:24418 Workerman[wsserver.php] stopping ...
+2024-04-16 18:38:14 pid:24418 Workerman[wsserver.php] has been stopped
+2024-04-16 18:38:15 pid:24429 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:05:31 pid:24429 Workerman[wsserver.php] stopping ...
+2024-04-16 19:05:31 pid:24429 Workerman[wsserver.php] has been stopped
+2024-04-16 19:05:32 pid:24504 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:06:46 pid:24504 Workerman[wsserver.php] stopping ...
+2024-04-16 19:06:46 pid:24504 Workerman[wsserver.php] has been stopped
+2024-04-16 19:06:46 pid:24509 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:12:52 pid:24509 Workerman[wsserver.php] stopping ...
+2024-04-16 19:12:52 pid:24509 Workerman[wsserver.php] has been stopped
+2024-04-16 19:12:52 pid:24573 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:14:05 pid:24573 Workerman[wsserver.php] stopping ...
+2024-04-16 19:14:05 pid:24573 Workerman[wsserver.php] has been stopped
+2024-04-16 19:14:06 pid:24578 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:14:11 pid:24579 Error: Call to a member function addTimer() on null in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:39
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(2579): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Worker->acceptConnection()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(112): Workerman\Worker::runAll()
+#7 {main}
+2024-04-16 19:14:11 pid:24578 worker[none:24579] exit with status 64000
+2024-04-16 19:14:19 pid:24578 Workerman[wsserver.php] stopping ...
+2024-04-16 19:14:19 pid:24578 Workerman[wsserver.php] has been stopped
+2024-04-16 19:17:57 pid:24592 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:33:16 pid:24592 Workerman[wsserver.php] stopping ...
+2024-04-16 19:33:16 pid:24592 Workerman[wsserver.php] has been stopped
+2024-04-16 19:52:32 pid:24669 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:53:00 pid:24669 Workerman[wsserver.php] stopping ...
+2024-04-16 19:53:00 pid:24669 Workerman[wsserver.php] has been stopped
+2024-04-16 19:53:01 pid:24673 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:53:53 pid:24673 Workerman[wsserver.php] stopping ...
+2024-04-16 19:53:53 pid:24673 Workerman[wsserver.php] has been stopped
+2024-04-16 19:53:54 pid:24676 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:54:27 pid:24676 Workerman[wsserver.php] stopping ...
+2024-04-16 19:54:27 pid:24676 Workerman[wsserver.php] has been stopped
+2024-04-16 19:54:27 pid:24681 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:55:07 pid:24681 Workerman[wsserver.php] stopping ...
+2024-04-16 19:55:07 pid:24681 Workerman[wsserver.php] has been stopped
+2024-04-16 19:55:08 pid:24684 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:55:31 pid:24684 Workerman[wsserver.php] stopping ...
+2024-04-16 19:55:31 pid:24684 Workerman[wsserver.php] has been stopped
+2024-04-16 19:58:18 pid:24691 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:58:52 pid:24691 Workerman[wsserver.php] stopping ...
+2024-04-16 19:58:52 pid:24691 Workerman[wsserver.php] has been stopped
+2024-04-16 19:58:53 pid:24694 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 19:58:57 pid:24695 Error: Object of class stdClass could not be converted to string in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:83
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(140): Workerman\Worker::runAll()
+#7 {main}
+2024-04-16 19:58:57 pid:24694 worker[none:24695] exit with status 64000
+2024-04-16 19:59:06 pid:24694 Workerman[wsserver.php] stopping ...
+2024-04-16 19:59:06 pid:24694 Workerman[wsserver.php] has been stopped
+2024-04-16 20:08:28 pid:24709 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:10:42 pid:24709 Workerman[wsserver.php] stopping ...
+2024-04-16 20:10:42 pid:24709 Workerman[wsserver.php] has been stopped
+2024-04-16 20:13:15 pid:24763 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:13:30 pid:24763 Workerman[wsserver.php] stopping ...
+2024-04-16 20:13:30 pid:24763 Workerman[wsserver.php] has been stopped
+2024-04-16 20:13:31 pid:24766 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:13:39 pid:24766 Workerman[wsserver.php] stopping ...
+2024-04-16 20:13:39 pid:24766 Workerman[wsserver.php] has been stopped
+2024-04-16 20:14:08 pid:24770 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:14:16 pid:24770 Workerman[wsserver.php] stopping ...
+2024-04-16 20:14:16 pid:24770 Workerman[wsserver.php] has been stopped
+2024-04-16 20:16:11 pid:24779 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:17:17 pid:24779 Workerman[wsserver.php] stopping ...
+2024-04-16 20:17:17 pid:24779 Workerman[wsserver.php] has been stopped
+2024-04-16 20:17:18 pid:24787 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:17:34 pid:24787 Workerman[wsserver.php] stopping ...
+2024-04-16 20:17:34 pid:24787 Workerman[wsserver.php] has been stopped
+2024-04-16 20:17:36 pid:24790 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:21:48 pid:24790 Workerman[wsserver.php] stopping ...
+2024-04-16 20:21:48 pid:24790 Workerman[wsserver.php] has been stopped
+2024-04-16 20:21:48 pid:24795 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:21:52 pid:24796 Error: Object of class stdClass could not be converted to string in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:83
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(122): Workerman\Worker::runAll()
+#7 {main}
+2024-04-16 20:21:52 pid:24795 worker[none:24796] exit with status 64000
+2024-04-16 20:21:55 pid:24795 Workerman[wsserver.php] stopping ...
+2024-04-16 20:21:55 pid:24795 Workerman[wsserver.php] has been stopped
+2024-04-16 20:23:53 pid:24799 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:23:56 pid:24800 Error: Object of class stdClass could not be converted to string in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:83
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(122): Workerman\Worker::runAll()
+#7 {main}
+2024-04-16 20:23:56 pid:24799 worker[none:24800] exit with status 64000
+2024-04-16 20:23:59 pid:24799 Workerman[wsserver.php] stopping ...
+2024-04-16 20:23:59 pid:24799 Workerman[wsserver.php] has been stopped
+2024-04-16 20:24:15 pid:24803 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:24:29 pid:24803 Workerman[wsserver.php] stopping ...
+2024-04-16 20:24:29 pid:24803 Workerman[wsserver.php] has been stopped
+2024-04-16 20:32:24 pid:24813 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:32:43 pid:24813 Workerman[wsserver.php] stopping ...
+2024-04-16 20:32:43 pid:24813 Workerman[wsserver.php] has been stopped
+2024-04-16 20:43:05 pid:24873 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:43:44 pid:24873 Workerman[wsserver.php] stopping ...
+2024-04-16 20:43:44 pid:24873 Workerman[wsserver.php] has been stopped
+2024-04-16 20:43:44 pid:24876 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:43:53 pid:24877 Exception: You can't send(array) to client, you need to convert it to a string.  in /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Protocols/Websocket.php:243
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(329): Workerman\Protocols\Websocket::encode()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(99): Workerman\Connection\TcpConnection->send()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(128): Workerman\Worker::runAll()
+#9 {main}
+2024-04-16 20:43:53 pid:24876 worker[none:24877] exit with status 64000
+2024-04-16 20:44:03 pid:24876 Workerman[wsserver.php] stopping ...
+2024-04-16 20:44:03 pid:24876 Workerman[wsserver.php] has been stopped
+2024-04-16 20:44:19 pid:24882 Workerman[wsserver.php] start in DEBUG mode
+2024-04-16 20:44:39 pid:24882 Workerman[wsserver.php] stopping ...
+2024-04-16 20:44:39 pid:24882 Workerman[wsserver.php] has been stopped
+2024-04-17 08:30:23 pid:38262 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:30:41 pid:38262 Workerman[wsserver.php] stopping ...
+2024-04-17 08:30:41 pid:38262 Workerman[wsserver.php] has been stopped
+2024-04-17 08:31:10 pid:38266 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:31:19 pid:38267 Error: Cannot use string offset as an array in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:97
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(145): Workerman\Worker::runAll()
+#7 {main}
+2024-04-17 08:31:19 pid:38266 worker[none:38267] exit with status 64000
+2024-04-17 08:31:30 pid:38266 Workerman[wsserver.php] stopping ...
+2024-04-17 08:31:30 pid:38266 Workerman[wsserver.php] has been stopped
+2024-04-17 08:31:54 pid:38271 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:31:59 pid:38272 Error: Cannot use string offset as an array in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:97
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(145): Workerman\Worker::runAll()
+#7 {main}
+2024-04-17 08:31:59 pid:38271 worker[none:38272] exit with status 64000
+2024-04-17 08:32:05 pid:38271 Workerman[wsserver.php] stopping ...
+2024-04-17 08:32:05 pid:38271 Workerman[wsserver.php] has been stopped
+2024-04-17 08:33:43 pid:38275 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:35:32 pid:38275 Workerman[wsserver.php] stopping ...
+2024-04-17 08:35:32 pid:38275 Workerman[wsserver.php] has been stopped
+2024-04-17 08:35:33 pid:38280 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:35:58 pid:38280 Workerman[wsserver.php] stopping ...
+2024-04-17 08:35:58 pid:38280 Workerman[wsserver.php] has been stopped
+2024-04-17 08:35:59 pid:38284 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:37:13 pid:38284 Workerman[wsserver.php] stopping ...
+2024-04-17 08:37:13 pid:38284 Workerman[wsserver.php] has been stopped
+2024-04-17 08:37:14 pid:38287 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:37:18 pid:38288 Error: Cannot use string offset as an array in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:99
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(147): Workerman\Worker::runAll()
+#7 {main}
+2024-04-17 08:37:18 pid:38287 worker[none:38288] exit with status 64000
+2024-04-17 08:37:50 pid:38287 Workerman[wsserver.php] stopping ...
+2024-04-17 08:37:50 pid:38287 Workerman[wsserver.php] has been stopped
+2024-04-17 08:37:50 pid:38292 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:38:36 pid:38292 Workerman[wsserver.php] stopping ...
+2024-04-17 08:38:36 pid:38292 Workerman[wsserver.php] has been stopped
+2024-04-17 08:38:40 pid:38295 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:39:07 pid:38295 Workerman[wsserver.php] stopping ...
+2024-04-17 08:39:07 pid:38295 Workerman[wsserver.php] has been stopped
+2024-04-17 08:39:19 pid:38346 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:42:51 pid:38346 Workerman[wsserver.php] stopping ...
+2024-04-17 08:42:51 pid:38346 Workerman[wsserver.php] has been stopped
+2024-04-17 08:44:24 pid:38360 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:46:13 pid:38360 Workerman[wsserver.php] stopping ...
+2024-04-17 08:46:13 pid:38360 Workerman[wsserver.php] has been stopped
+2024-04-17 08:46:13 pid:38363 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:47:25 pid:38363 Workerman[wsserver.php] stopping ...
+2024-04-17 08:47:25 pid:38363 Workerman[wsserver.php] has been stopped
+2024-04-17 08:47:26 pid:38368 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:48:37 pid:38368 Workerman[wsserver.php] stopping ...
+2024-04-17 08:48:37 pid:38368 Workerman[wsserver.php] has been stopped
+2024-04-17 08:48:37 pid:38371 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 08:51:03 pid:38371 Workerman[wsserver.php] stopping ...
+2024-04-17 08:51:03 pid:38371 Workerman[wsserver.php] has been stopped
+2024-04-17 09:21:33 pid:38448 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:23:00 pid:38448 Workerman[wsserver.php] stopping ...
+2024-04-17 09:23:00 pid:38448 Workerman[wsserver.php] has been stopped
+2024-04-17 09:23:01 pid:38454 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:23:54 pid:38454 Workerman[wsserver.php] stopping ...
+2024-04-17 09:23:54 pid:38454 Workerman[wsserver.php] has been stopped
+2024-04-17 09:23:55 pid:38457 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:28:16 pid:38457 Workerman[wsserver.php] stopping ...
+2024-04-17 09:28:16 pid:38457 Workerman[wsserver.php] has been stopped
+2024-04-17 09:28:16 pid:38470 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:39:31 pid:38470 Workerman[wsserver.php] stopping ...
+2024-04-17 09:39:31 pid:38470 Workerman[wsserver.php] has been stopped
+2024-04-17 09:39:38 pid:38533 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:42:31 pid:38533 Workerman[wsserver.php] stopping ...
+2024-04-17 09:42:31 pid:38533 Workerman[wsserver.php] has been stopped
+2024-04-17 09:42:31 pid:38537 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:42:57 pid:38537 Workerman[wsserver.php] stopping ...
+2024-04-17 09:42:57 pid:38537 Workerman[wsserver.php] has been stopped
+2024-04-17 09:45:42 pid:38543 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:47:47 pid:38543 Workerman[wsserver.php] stopping ...
+2024-04-17 09:47:47 pid:38543 Workerman[wsserver.php] has been stopped
+2024-04-17 09:47:59 pid:38551 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:48:40 pid:38551 Workerman[wsserver.php] stopping ...
+2024-04-17 09:48:40 pid:38551 Workerman[wsserver.php] has been stopped
+2024-04-17 09:48:41 pid:38554 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 09:49:02 pid:38554 Workerman[wsserver.php] stopping ...
+2024-04-17 09:49:02 pid:38554 Workerman[wsserver.php] has been stopped
+2024-04-17 11:27:59 pid:38989 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:31:48 pid:38989 Workerman[wsserver.php] stopping ...
+2024-04-17 11:31:48 pid:38989 Workerman[wsserver.php] has been stopped
+2024-04-17 11:43:16 pid:39052 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:43:35 pid:39052 Workerman[wsserver.php] stopping ...
+2024-04-17 11:43:35 pid:39052 Workerman[wsserver.php] has been stopped
+2024-04-17 11:43:36 pid:39054 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:44:06 pid:39054 Workerman[wsserver.php] stopping ...
+2024-04-17 11:44:06 pid:39054 Workerman[wsserver.php] has been stopped
+2024-04-17 11:44:51 pid:39058 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:45:21 pid:39058 Workerman[wsserver.php] stopping ...
+2024-04-17 11:45:21 pid:39058 Workerman[wsserver.php] has been stopped
+2024-04-17 11:46:25 pid:39068 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:46:50 pid:39068 Workerman[wsserver.php] stopping ...
+2024-04-17 11:46:50 pid:39068 Workerman[wsserver.php] has been stopped
+2024-04-17 11:46:51 pid:39070 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:53:01 pid:39070 Workerman[wsserver.php] stopping ...
+2024-04-17 11:53:01 pid:39070 Workerman[wsserver.php] has been stopped
+2024-04-17 11:53:02 pid:39079 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:54:09 pid:39079 Workerman[wsserver.php] stopping ...
+2024-04-17 11:54:09 pid:39079 Workerman[wsserver.php] has been stopped
+2024-04-17 11:54:11 pid:39081 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 11:58:29 pid:39081 Workerman[wsserver.php] stopping ...
+2024-04-17 11:58:29 pid:39081 Workerman[wsserver.php] has been stopped
+2024-04-17 12:01:16 pid:39087 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:05:27 pid:39087 Workerman[wsserver.php] stopping ...
+2024-04-17 12:05:27 pid:39087 Workerman[wsserver.php] has been stopped
+2024-04-17 12:05:50 pid:39093 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:06:34 pid:39093 Workerman[wsserver.php] stopping ...
+2024-04-17 12:06:34 pid:39093 Workerman[wsserver.php] has been stopped
+2024-04-17 12:11:28 pid:39148 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:12:10 pid:39148 Workerman[wsserver.php] stopping ...
+2024-04-17 12:12:10 pid:39148 Workerman[wsserver.php] has been stopped
+2024-04-17 12:15:25 pid:39158 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:16:00 pid:39158 Workerman[wsserver.php] stopping ...
+2024-04-17 12:16:00 pid:39158 Workerman[wsserver.php] has been stopped
+2024-04-17 12:19:06 pid:39169 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:19:57 pid:39169 Workerman[wsserver.php] stopping ...
+2024-04-17 12:19:57 pid:39169 Workerman[wsserver.php] has been stopped
+2024-04-17 12:46:14 pid:39275 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:46:23 pid:39276 Error: Cannot use object of type Workerman\Connection\TcpConnection as array in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:113
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Connection/TcpConnection.php(646): {closure}()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(311): Workerman\Connection\TcpConnection->baseRead()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(228): Workerman\Worker::runAll()
+#7 {main}
+2024-04-17 12:46:23 pid:39275 worker[none:39276] exit with status 64000
+2024-04-17 12:46:34 pid:39275 Workerman[wsserver.php] stopping ...
+2024-04-17 12:46:34 pid:39275 Workerman[wsserver.php] has been stopped
+2024-04-17 12:49:36 pid:39283 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:50:56 pid:39283 Workerman[wsserver.php] stopping ...
+2024-04-17 12:50:56 pid:39283 Workerman[wsserver.php] has been stopped
+2024-04-17 12:50:57 pid:39289 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:51:15 pid:39289 Workerman[wsserver.php] stopping ...
+2024-04-17 12:51:15 pid:39289 Workerman[wsserver.php] has been stopped
+2024-04-17 12:52:09 pid:39294 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 12:58:01 pid:39294 Workerman[wsserver.php] stopping ...
+2024-04-17 12:58:01 pid:39294 Workerman[wsserver.php] has been stopped
+2024-04-17 13:00:38 pid:39304 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:09:19 pid:39304 Workerman[wsserver.php] stopping ...
+2024-04-17 13:09:19 pid:39304 Workerman[wsserver.php] has been stopped
+2024-04-17 13:18:02 pid:39405 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:28:46 pid:39405 Workerman[wsserver.php] stopping ...
+2024-04-17 13:28:46 pid:39405 Workerman[wsserver.php] has been stopped
+2024-04-17 13:28:47 pid:39417 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:31:25 pid:39417 Workerman[wsserver.php] stopping ...
+2024-04-17 13:31:25 pid:39417 Workerman[wsserver.php] has been stopped
+2024-04-17 13:31:26 pid:39420 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:34:07 pid:39420 Workerman[wsserver.php] stopping ...
+2024-04-17 13:34:07 pid:39420 Workerman[wsserver.php] has been stopped
+2024-04-17 13:34:08 pid:39425 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:37:47 pid:39425 Workerman[wsserver.php] stopping ...
+2024-04-17 13:37:47 pid:39425 Workerman[wsserver.php] has been stopped
+2024-04-17 13:38:23 pid:39429 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:39:25 pid:39429 Workerman[wsserver.php] stopping ...
+2024-04-17 13:39:25 pid:39429 Workerman[wsserver.php] has been stopped
+2024-04-17 13:39:26 pid:39481 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:39:34 pid:39481 Workerman[wsserver.php] stopping ...
+2024-04-17 13:39:34 pid:39481 Workerman[wsserver.php] has been stopped
+2024-04-17 13:40:26 pid:39485 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:41:34 pid:39485 Workerman[wsserver.php] stopping ...
+2024-04-17 13:41:34 pid:39485 Workerman[wsserver.php] has been stopped
+2024-04-17 13:41:50 pid:39489 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:42:42 pid:39489 Workerman[wsserver.php] stopping ...
+2024-04-17 13:42:42 pid:39489 Workerman[wsserver.php] has been stopped
+2024-04-17 13:42:42 pid:39492 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:43:05 pid:39492 Workerman[wsserver.php] stopping ...
+2024-04-17 13:43:05 pid:39492 Workerman[wsserver.php] has been stopped
+2024-04-17 13:43:12 pid:39496 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:44:59 pid:39496 Workerman[wsserver.php] stopping ...
+2024-04-17 13:44:59 pid:39496 Workerman[wsserver.php] has been stopped
+2024-04-17 13:44:59 pid:39501 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:46:02 pid:39501 Workerman[wsserver.php] stopping ...
+2024-04-17 13:46:02 pid:39501 Workerman[wsserver.php] has been stopped
+2024-04-17 13:46:03 pid:39508 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:54:31 pid:39508 Workerman[wsserver.php] stopping ...
+2024-04-17 13:54:31 pid:39508 Workerman[wsserver.php] has been stopped
+2024-04-17 13:54:31 pid:39552 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 13:54:58 pid:39552 Workerman[wsserver.php] stopping ...
+2024-04-17 13:54:58 pid:39552 Workerman[wsserver.php] has been stopped
+2024-04-17 14:00:14 pid:39560 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:01:19 pid:39560 Workerman[wsserver.php] stopping ...
+2024-04-17 14:01:19 pid:39560 Workerman[wsserver.php] has been stopped
+2024-04-17 14:01:33 pid:39566 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:01:52 pid:39566 Workerman[wsserver.php] stopping ...
+2024-04-17 14:01:52 pid:39566 Workerman[wsserver.php] has been stopped
+2024-04-17 14:04:31 pid:39575 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:05:17 pid:39575 Workerman[wsserver.php] stopping ...
+2024-04-17 14:05:17 pid:39575 Workerman[wsserver.php] has been stopped
+2024-04-17 14:05:18 pid:39581 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:05:51 pid:39581 Workerman[wsserver.php] stopping ...
+2024-04-17 14:05:51 pid:39581 Workerman[wsserver.php] has been stopped
+2024-04-17 14:05:51 pid:39585 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:13:30 pid:39585 Workerman[wsserver.php] stopping ...
+2024-04-17 14:13:31 pid:39585 Workerman[wsserver.php] has been stopped
+2024-04-17 14:13:31 pid:39694 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:14:26 pid:39694 Workerman[wsserver.php] stopping ...
+2024-04-17 14:14:26 pid:39694 Workerman[wsserver.php] has been stopped
+2024-04-17 14:14:27 pid:39699 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:14:40 pid:39699 Workerman[wsserver.php] stopping ...
+2024-04-17 14:14:40 pid:39699 Workerman[wsserver.php] has been stopped
+2024-04-17 14:14:51 pid:39702 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:15:04 pid:39702 Workerman[wsserver.php] stopping ...
+2024-04-17 14:15:04 pid:39702 Workerman[wsserver.php] has been stopped
+2024-04-17 14:15:10 pid:39705 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:15:35 pid:39705 Workerman[wsserver.php] stopping ...
+2024-04-17 14:15:35 pid:39705 Workerman[wsserver.php] has been stopped
+2024-04-17 14:33:55 pid:39766 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:34:54 pid:39766 Workerman[wsserver.php] stopping ...
+2024-04-17 14:34:54 pid:39766 Workerman[wsserver.php] has been stopped
+2024-04-17 14:34:55 pid:39770 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:36:51 pid:39770 Workerman[wsserver.php] stopping ...
+2024-04-17 14:36:51 pid:39770 Workerman[wsserver.php] has been stopped
+2024-04-17 14:36:52 pid:39775 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:37:37 pid:39775 Workerman[wsserver.php] stopping ...
+2024-04-17 14:37:37 pid:39775 Workerman[wsserver.php] has been stopped
+2024-04-17 14:40:30 pid:39827 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:40:57 pid:39827 Workerman[wsserver.php] stopping ...
+2024-04-17 14:40:57 pid:39827 Workerman[wsserver.php] has been stopped
+2024-04-17 14:40:57 pid:39829 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:41:41 pid:39829 Workerman[wsserver.php] stopping ...
+2024-04-17 14:41:41 pid:39829 Workerman[wsserver.php] has been stopped
+2024-04-17 14:41:41 pid:39832 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:41:57 pid:39832 Workerman[wsserver.php] stopping ...
+2024-04-17 14:41:57 pid:39832 Workerman[wsserver.php] has been stopped
+2024-04-17 14:49:29 pid:39841 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:50:37 pid:39841 Workerman[wsserver.php] stopping ...
+2024-04-17 14:50:37 pid:39841 Workerman[wsserver.php] has been stopped
+2024-04-17 14:50:37 pid:39844 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:51:09 pid:39844 Workerman[wsserver.php] stopping ...
+2024-04-17 14:51:09 pid:39844 Workerman[wsserver.php] has been stopped
+2024-04-17 14:51:44 pid:39848 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:52:45 pid:39848 Workerman[wsserver.php] stopping ...
+2024-04-17 14:52:45 pid:39848 Workerman[wsserver.php] has been stopped
+2024-04-17 14:52:45 pid:39852 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:53:56 pid:39852 Workerman[wsserver.php] stopping ...
+2024-04-17 14:53:56 pid:39852 Workerman[wsserver.php] has been stopped
+2024-04-17 14:53:56 pid:39858 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:55:00 pid:39858 Workerman[wsserver.php] stopping ...
+2024-04-17 14:55:00 pid:39858 Workerman[wsserver.php] has been stopped
+2024-04-17 14:55:00 pid:39862 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 14:59:23 pid:39862 Workerman[wsserver.php] stopping ...
+2024-04-17 14:59:23 pid:39862 Workerman[wsserver.php] has been stopped
+2024-04-17 14:59:23 pid:39870 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:00:01 pid:39870 Workerman[wsserver.php] stopping ...
+2024-04-17 15:00:01 pid:39870 Workerman[wsserver.php] has been stopped
+2024-04-17 15:00:01 pid:39873 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:00:19 pid:39873 Workerman[wsserver.php] stopping ...
+2024-04-17 15:00:19 pid:39873 Workerman[wsserver.php] has been stopped
+2024-04-17 15:00:20 pid:39875 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:00:55 pid:39875 Workerman[wsserver.php] stopping ...
+2024-04-17 15:00:55 pid:39875 Workerman[wsserver.php] has been stopped
+2024-04-17 15:00:56 pid:39878 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:02:34 pid:39878 Workerman[wsserver.php] stopping ...
+2024-04-17 15:02:34 pid:39878 Workerman[wsserver.php] has been stopped
+2024-04-17 15:03:49 pid:39883 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:04:25 pid:39883 Workerman[wsserver.php] stopping ...
+2024-04-17 15:04:25 pid:39883 Workerman[wsserver.php] has been stopped
+2024-04-17 15:04:25 pid:39885 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:05:17 pid:39885 Workerman[wsserver.php] stopping ...
+2024-04-17 15:05:17 pid:39885 Workerman[wsserver.php] has been stopped
+2024-04-17 15:05:18 pid:39887 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:06:30 pid:39887 Workerman[wsserver.php] stopping ...
+2024-04-17 15:06:30 pid:39887 Workerman[wsserver.php] has been stopped
+2024-04-17 15:06:31 pid:39892 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:07:26 pid:39892 Workerman[wsserver.php] stopping ...
+2024-04-17 15:07:26 pid:39892 Workerman[wsserver.php] has been stopped
+2024-04-17 15:07:27 pid:39896 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:17:42 pid:39896 Workerman[wsserver.php] stopping ...
+2024-04-17 15:17:42 pid:39896 Workerman[wsserver.php] has been stopped
+2024-04-17 15:17:43 pid:39960 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:19:28 pid:39960 Workerman[wsserver.php] stopping ...
+2024-04-17 15:19:28 pid:39960 Workerman[wsserver.php] has been stopped
+2024-04-17 15:19:29 pid:39970 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:20:19 pid:39970 Workerman[wsserver.php] stopping ...
+2024-04-17 15:20:19 pid:39970 Workerman[wsserver.php] has been stopped
+2024-04-17 15:20:19 pid:39973 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:20:35 pid:39973 Workerman[wsserver.php] stopping ...
+2024-04-17 15:20:35 pid:39973 Workerman[wsserver.php] has been stopped
+2024-04-17 15:20:54 pid:39976 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:26:28 pid:39976 Workerman[wsserver.php] stopping ...
+2024-04-17 15:26:28 pid:39976 Workerman[wsserver.php] has been stopped
+2024-04-17 15:26:29 pid:39986 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:26:52 pid:39986 Workerman[wsserver.php] stopping ...
+2024-04-17 15:26:52 pid:39986 Workerman[wsserver.php] has been stopped
+2024-04-17 15:26:53 pid:39990 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:27:23 pid:39990 Workerman[wsserver.php] stopping ...
+2024-04-17 15:27:23 pid:39990 Workerman[wsserver.php] has been stopped
+2024-04-17 15:27:23 pid:39993 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:29:09 pid:39993 Workerman[wsserver.php] stopping ...
+2024-04-17 15:29:09 pid:39993 Workerman[wsserver.php] has been stopped
+2024-04-17 15:29:09 pid:39997 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:29:27 pid:39997 Workerman[wsserver.php] stopping ...
+2024-04-17 15:29:27 pid:39997 Workerman[wsserver.php] has been stopped
+2024-04-17 15:29:27 pid:39999 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:29:59 pid:39999 Workerman[wsserver.php] stopping ...
+2024-04-17 15:29:59 pid:39999 Workerman[wsserver.php] has been stopped
+2024-04-17 15:29:59 pid:40003 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:35:18 pid:40003 Workerman[wsserver.php] stopping ...
+2024-04-17 15:35:18 pid:40003 Workerman[wsserver.php] has been stopped
+2024-04-17 15:35:19 pid:40012 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:36:13 pid:40012 Workerman[wsserver.php] stopping ...
+2024-04-17 15:36:13 pid:40012 Workerman[wsserver.php] has been stopped
+2024-04-17 15:36:13 pid:40017 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:40:43 pid:40017 Workerman[wsserver.php] stopping ...
+2024-04-17 15:40:43 pid:40017 Workerman[wsserver.php] has been stopped
+2024-04-17 15:40:43 pid:40071 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:40:52 pid:40071 Workerman[wsserver.php] stopping ...
+2024-04-17 15:40:52 pid:40071 Workerman[wsserver.php] has been stopped
+2024-04-17 15:50:23 pid:40083 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:51:10 pid:40083 Workerman[wsserver.php] stopping ...
+2024-04-17 15:51:10 pid:40083 Workerman[wsserver.php] has been stopped
+2024-04-17 15:51:11 pid:40089 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:51:22 pid:40089 Workerman[wsserver.php] stopping ...
+2024-04-17 15:51:22 pid:40089 Workerman[wsserver.php] has been stopped
+2024-04-17 15:51:55 pid:40093 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:52:54 pid:40093 Workerman[wsserver.php] stopping ...
+2024-04-17 15:52:54 pid:40093 Workerman[wsserver.php] has been stopped
+2024-04-17 15:52:55 pid:40097 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:53:05 pid:40097 Workerman[wsserver.php] stopping ...
+2024-04-17 15:53:05 pid:40097 Workerman[wsserver.php] has been stopped
+2024-04-17 15:55:07 pid:40102 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:55:31 pid:40102 Workerman[wsserver.php] stopping ...
+2024-04-17 15:55:31 pid:40102 Workerman[wsserver.php] has been stopped
+2024-04-17 15:56:01 pid:40106 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 15:56:11 pid:40106 Workerman[wsserver.php] stopping ...
+2024-04-17 15:56:11 pid:40106 Workerman[wsserver.php] has been stopped
+2024-04-17 16:02:51 pid:40115 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:02:57 pid:40115 Workerman[wsserver.php] stopping ...
+2024-04-17 16:02:57 pid:40115 Workerman[wsserver.php] has been stopped
+2024-04-17 16:04:38 pid:40120 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:04:43 pid:40120 Workerman[wsserver.php] stopping ...
+2024-04-17 16:04:43 pid:40120 Workerman[wsserver.php] has been stopped
+2024-04-17 16:04:52 pid:40124 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:04:56 pid:40124 Workerman[wsserver.php] stopping ...
+2024-04-17 16:04:56 pid:40124 Workerman[wsserver.php] has been stopped
+2024-04-17 16:07:12 pid:40137 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:07:21 pid:40137 Workerman[wsserver.php] stopping ...
+2024-04-17 16:07:21 pid:40137 Workerman[wsserver.php] has been stopped
+2024-04-17 16:07:40 pid:40140 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:08:08 pid:40140 Workerman[wsserver.php] stopping ...
+2024-04-17 16:08:08 pid:40140 Workerman[wsserver.php] has been stopped
+2024-04-17 16:08:08 pid:40143 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:08:15 pid:40143 Workerman[wsserver.php] stopping ...
+2024-04-17 16:08:15 pid:40143 Workerman[wsserver.php] has been stopped
+2024-04-17 16:08:25 pid:40146 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:08:32 pid:40146 Workerman[wsserver.php] stopping ...
+2024-04-17 16:08:32 pid:40146 Workerman[wsserver.php] has been stopped
+2024-04-17 16:13:40 pid:40207 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:13:45 pid:40207 Workerman[wsserver.php] stopping ...
+2024-04-17 16:13:45 pid:40207 Workerman[wsserver.php] has been stopped
+2024-04-17 16:17:37 pid:40218 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:17:55 pid:40218 Workerman[wsserver.php] stopping ...
+2024-04-17 16:17:55 pid:40218 Workerman[wsserver.php] has been stopped
+2024-04-17 16:20:40 pid:40223 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:20:47 pid:40223 Workerman[wsserver.php] stopping ...
+2024-04-17 16:20:47 pid:40223 Workerman[wsserver.php] has been stopped
+2024-04-17 16:21:12 pid:40227 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:21:16 pid:40227 Workerman[wsserver.php] stopping ...
+2024-04-17 16:21:16 pid:40227 Workerman[wsserver.php] has been stopped
+2024-04-17 16:21:27 pid:40230 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:21:30 pid:40230 Workerman[wsserver.php] stopping ...
+2024-04-17 16:21:30 pid:40230 Workerman[wsserver.php] has been stopped
+2024-04-17 16:23:10 pid:40235 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:23:38 pid:40235 Workerman[wsserver.php] stopping ...
+2024-04-17 16:23:38 pid:40235 Workerman[wsserver.php] has been stopped
+2024-04-17 16:25:33 pid:40247 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:25:44 pid:40247 Workerman[wsserver.php] stopping ...
+2024-04-17 16:25:44 pid:40247 Workerman[wsserver.php] has been stopped
+2024-04-17 16:29:14 pid:40258 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:32:58 pid:40258 Workerman[wsserver.php] stopping ...
+2024-04-17 16:32:58 pid:40258 Workerman[wsserver.php] has been stopped
+2024-04-17 16:32:59 pid:40265 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:33:18 pid:40265 Workerman[wsserver.php] stopping ...
+2024-04-17 16:33:18 pid:40265 Workerman[wsserver.php] has been stopped
+2024-04-17 16:34:10 pid:40270 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:34:23 pid:40270 Workerman[wsserver.php] stopping ...
+2024-04-17 16:34:23 pid:40270 Workerman[wsserver.php] has been stopped
+2024-04-17 16:36:17 pid:40277 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:36:21 pid:40278 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:264
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(264): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(237): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(359): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:36:21 pid:40277 worker[none:40278] exit with status 64000
+2024-04-17 16:36:22 pid:40279 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:264
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(264): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(237): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(359): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:36:22 pid:40277 worker[none:40279] exit with status 64000
+2024-04-17 16:36:26 pid:40280 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:264
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(264): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(237): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(359): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:36:26 pid:40277 worker[none:40280] exit with status 64000
+2024-04-17 16:36:28 pid:40281 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:264
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(264): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(237): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(359): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:36:28 pid:40277 worker[none:40281] exit with status 64000
+2024-04-17 16:36:45 pid:40277 Workerman[wsserver.php] stopping ...
+2024-04-17 16:36:45 pid:40277 Workerman[wsserver.php] has been stopped
+2024-04-17 16:36:46 pid:40283 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:36:48 pid:40284 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:264
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(264): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(237): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(359): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:36:48 pid:40283 worker[none:40284] exit with status 64000
+2024-04-17 16:36:56 pid:40283 Workerman[wsserver.php] stopping ...
+2024-04-17 16:36:56 pid:40283 Workerman[wsserver.php] has been stopped
+2024-04-17 16:38:54 pid:40288 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:39:23 pid:40288 Workerman[wsserver.php] stopping ...
+2024-04-17 16:39:23 pid:40288 Workerman[wsserver.php] has been stopped
+2024-04-17 16:39:56 pid:40342 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:40:36 pid:40342 Workerman[wsserver.php] stopping ...
+2024-04-17 16:40:36 pid:40342 Workerman[wsserver.php] has been stopped
+2024-04-17 16:41:11 pid:40345 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:41:27 pid:40345 Workerman[wsserver.php] stopping ...
+2024-04-17 16:41:27 pid:40345 Workerman[wsserver.php] has been stopped
+2024-04-17 16:42:42 pid:40350 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:42:53 pid:40350 Workerman[wsserver.php] stopping ...
+2024-04-17 16:42:53 pid:40350 Workerman[wsserver.php] has been stopped
+2024-04-17 16:42:57 pid:40353 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:43:09 pid:40353 Workerman[wsserver.php] stopping ...
+2024-04-17 16:43:09 pid:40353 Workerman[wsserver.php] has been stopped
+2024-04-17 16:44:18 pid:40358 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:44:47 pid:40358 Workerman[wsserver.php] stopping ...
+2024-04-17 16:44:47 pid:40358 Workerman[wsserver.php] has been stopped
+2024-04-17 16:45:34 pid:40364 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:45:35 pid:40365 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:269
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(269): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(240): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(364): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:45:35 pid:40364 worker[none:40365] exit with status 64000
+2024-04-17 16:45:36 pid:40366 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:269
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(269): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(240): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(364): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:45:36 pid:40364 worker[none:40366] exit with status 64000
+2024-04-17 16:45:45 pid:40364 Workerman[wsserver.php] stopping ...
+2024-04-17 16:45:45 pid:40364 Workerman[wsserver.php] has been stopped
+2024-04-17 16:47:50 pid:40375 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:47:52 pid:40376 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:269
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(269): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(240): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(364): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:47:52 pid:40375 worker[none:40376] exit with status 64000
+2024-04-17 16:47:53 pid:40377 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:269
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(269): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(240): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(364): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:47:53 pid:40375 worker[none:40377] exit with status 64000
+2024-04-17 16:47:59 pid:40375 Workerman[wsserver.php] stopping ...
+2024-04-17 16:47:59 pid:40375 Workerman[wsserver.php] has been stopped
+2024-04-17 16:49:33 pid:40383 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:49:37 pid:40384 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:270
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(270): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(241): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(365): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:49:37 pid:40383 worker[none:40384] exit with status 64000
+2024-04-17 16:49:39 pid:40385 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:270
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(270): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(241): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1788): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1724): Workerman\Worker::monitorWorkersForLinux()
+#9 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(562): Workerman\Worker::monitorWorkers()
+#10 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(365): Workerman\Worker::runAll()
+#11 {main}
+2024-04-17 16:49:39 pid:40383 worker[none:40385] exit with status 64000
+2024-04-17 16:49:46 pid:40383 Workerman[wsserver.php] stopping ...
+2024-04-17 16:49:46 pid:40383 Workerman[wsserver.php] has been stopped
+2024-04-17 16:50:10 pid:40389 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:50:33 pid:40389 Workerman[wsserver.php] stopping ...
+2024-04-17 16:50:33 pid:40389 Workerman[wsserver.php] has been stopped
+2024-04-17 16:52:46 pid:40395 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:53:12 pid:40395 Workerman[wsserver.php] stopping ...
+2024-04-17 16:53:12 pid:40395 Workerman[wsserver.php] has been stopped
+2024-04-17 16:53:48 pid:40399 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:54:01 pid:40400 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:271
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(271): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(243): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(366): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 16:54:01 pid:40399 worker[none:40400] exit with status 64000
+2024-04-17 16:54:10 pid:40399 Workerman[wsserver.php] stopping ...
+2024-04-17 16:54:10 pid:40399 Workerman[wsserver.php] has been stopped
+2024-04-17 16:54:54 pid:40405 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:55:06 pid:40405 Workerman[wsserver.php] stopping ...
+2024-04-17 16:55:06 pid:40405 Workerman[wsserver.php] has been stopped
+2024-04-17 16:55:32 pid:40409 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:56:17 pid:40409 Workerman[wsserver.php] stopping ...
+2024-04-17 16:56:17 pid:40409 Workerman[wsserver.php] has been stopped
+2024-04-17 16:56:17 pid:40413 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:56:59 pid:40413 Workerman[wsserver.php] stopping ...
+2024-04-17 16:56:59 pid:40413 Workerman[wsserver.php] has been stopped
+2024-04-17 16:58:03 pid:40417 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 16:58:10 pid:40417 Workerman[wsserver.php] stopping ...
+2024-04-17 16:58:10 pid:40417 Workerman[wsserver.php] has been stopped
+2024-04-17 17:02:17 pid:40429 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:02:31 pid:40429 Workerman[wsserver.php] stopping ...
+2024-04-17 17:02:31 pid:40429 Workerman[wsserver.php] has been stopped
+2024-04-17 17:03:22 pid:40433 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:03:39 pid:40433 Workerman[wsserver.php] stopping ...
+2024-04-17 17:03:39 pid:40433 Workerman[wsserver.php] has been stopped
+2024-04-17 17:04:02 pid:40437 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:04:09 pid:40437 Workerman[wsserver.php] stopping ...
+2024-04-17 17:04:09 pid:40437 Workerman[wsserver.php] has been stopped
+2024-04-17 17:06:22 pid:40446 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:06:31 pid:40446 Workerman[wsserver.php] stopping ...
+2024-04-17 17:06:31 pid:40446 Workerman[wsserver.php] has been stopped
+2024-04-17 17:07:23 pid:40452 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:07:33 pid:40452 Workerman[wsserver.php] stopping ...
+2024-04-17 17:07:33 pid:40452 Workerman[wsserver.php] has been stopped
+2024-04-17 17:09:42 pid:40504 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:09:53 pid:40504 Workerman[wsserver.php] stopping ...
+2024-04-17 17:09:53 pid:40504 Workerman[wsserver.php] has been stopped
+2024-04-17 17:10:03 pid:40508 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:10:12 pid:40508 Workerman[wsserver.php] stopping ...
+2024-04-17 17:10:12 pid:40508 Workerman[wsserver.php] has been stopped
+2024-04-17 17:12:57 pid:40513 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:17:04 pid:40513 Workerman[wsserver.php] stopping ...
+2024-04-17 17:17:04 pid:40513 Workerman[wsserver.php] has been stopped
+2024-04-17 17:17:05 pid:40531 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:17:27 pid:40531 Workerman[wsserver.php] stopping ...
+2024-04-17 17:17:27 pid:40531 Workerman[wsserver.php] has been stopped
+2024-04-17 17:18:54 pid:40536 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:19:11 pid:40536 Workerman[wsserver.php] stopping ...
+2024-04-17 17:19:11 pid:40536 Workerman[wsserver.php] has been stopped
+2024-04-17 17:19:57 pid:40539 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:20:10 pid:40539 Workerman[wsserver.php] stopping ...
+2024-04-17 17:20:10 pid:40539 Workerman[wsserver.php] has been stopped
+2024-04-17 17:21:45 pid:40542 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:21:59 pid:40542 Workerman[wsserver.php] stopping ...
+2024-04-17 17:21:59 pid:40542 Workerman[wsserver.php] has been stopped
+2024-04-17 17:22:21 pid:40547 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:22:39 pid:40547 Workerman[wsserver.php] stopping ...
+2024-04-17 17:22:39 pid:40547 Workerman[wsserver.php] has been stopped
+2024-04-17 17:24:26 pid:40553 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:24:41 pid:40553 Workerman[wsserver.php] stopping ...
+2024-04-17 17:24:41 pid:40553 Workerman[wsserver.php] has been stopped
+2024-04-17 17:24:52 pid:40557 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:25:06 pid:40557 Workerman[wsserver.php] stopping ...
+2024-04-17 17:25:06 pid:40557 Workerman[wsserver.php] has been stopped
+2024-04-17 17:25:20 pid:40560 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:25:29 pid:40560 Workerman[wsserver.php] stopping ...
+2024-04-17 17:25:29 pid:40560 Workerman[wsserver.php] has been stopped
+2024-04-17 17:28:22 pid:40565 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:28:36 pid:40565 Workerman[wsserver.php] stopping ...
+2024-04-17 17:28:36 pid:40565 Workerman[wsserver.php] has been stopped
+2024-04-17 17:31:09 pid:40570 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:31:21 pid:40570 Workerman[wsserver.php] stopping ...
+2024-04-17 17:31:21 pid:40570 Workerman[wsserver.php] has been stopped
+2024-04-17 17:31:33 pid:40574 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:31:43 pid:40574 Workerman[wsserver.php] stopping ...
+2024-04-17 17:31:43 pid:40574 Workerman[wsserver.php] has been stopped
+2024-04-17 17:32:46 pid:40577 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:32:59 pid:40577 Workerman[wsserver.php] stopping ...
+2024-04-17 17:32:59 pid:40577 Workerman[wsserver.php] has been stopped
+2024-04-17 17:33:14 pid:40581 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 17:33:24 pid:40581 Workerman[wsserver.php] stopping ...
+2024-04-17 17:33:24 pid:40581 Workerman[wsserver.php] has been stopped
+2024-04-17 19:07:08 pid:41020 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:07:46 pid:41020 Workerman[wsserver.php] stopping ...
+2024-04-17 19:07:46 pid:41020 Workerman[wsserver.php] has been stopped
+2024-04-17 19:08:28 pid:41023 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:08:40 pid:41023 Workerman[wsserver.php] stopping ...
+2024-04-17 19:08:40 pid:41023 Workerman[wsserver.php] has been stopped
+2024-04-17 19:09:07 pid:41077 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:18:35 pid:41078 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:329
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(329): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(245): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(428): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 19:18:35 pid:41077 worker[none:41078] exit with status 64000
+2024-04-17 19:25:16 pid:41077 Workerman[wsserver.php] stopping ...
+2024-04-17 19:25:16 pid:41077 Workerman[wsserver.php] has been stopped
+2024-04-17 19:30:21 pid:41096 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:31:55 pid:41096 Workerman[wsserver.php] stopping ...
+2024-04-17 19:31:55 pid:41096 Workerman[wsserver.php] has been stopped
+2024-04-17 19:34:23 pid:41132 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:34:47 pid:41132 Workerman[wsserver.php] stopping ...
+2024-04-17 19:34:47 pid:41132 Workerman[wsserver.php] has been stopped
+2024-04-17 19:39:43 pid:41195 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:40:12 pid:41195 Workerman[wsserver.php] stopping ...
+2024-04-17 19:40:12 pid:41195 Workerman[wsserver.php] has been stopped
+2024-04-17 19:42:13 pid:41197 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:42:30 pid:41197 Workerman[wsserver.php] stopping ...
+2024-04-17 19:42:30 pid:41197 Workerman[wsserver.php] has been stopped
+2024-04-17 19:49:10 pid:41217 Workerman[wsserver.php] start in DEBUG mode
+2024-04-17 19:49:28 pid:41218 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:329
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(329): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(245): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(428): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 19:49:28 pid:41217 worker[none:41218] exit with status 64000
+2024-04-17 19:49:33 pid:41217 Workerman[wsserver.php] stopping ...
+2024-04-17 19:49:33 pid:41217 Workerman[wsserver.php] has been stopped
+2024-04-17 20:42:05 pid:566 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-17 20:42:50 pid:656 Workerman[wsserver.php] stopping ...
+2024-04-17 20:42:50 pid:656 Workerman[wsserver.php] has been stopped
+2024-04-17 20:43:01 pid:559 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-17 20:57:13 pid:652 Workerman[wsserver.php] stopping ...
+2024-04-17 20:57:13 pid:652 Workerman[wsserver.php] has been stopped
+2024-04-17 20:57:24 pid:567 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-17 20:57:46 pid:672 TypeError: array_slice(): Argument #1 ($array) must be of type array, null given in /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php:329
+Stack trace:
+#0 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(329): array_slice()
+#1 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(245): checkTerritory()
+#2 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(238): {closure}()
+#3 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Events/Select.php(299): Workerman\Events\Select->tick()
+#4 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1638): Workerman\Events\Select->loop()
+#5 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1429): Workerman\Worker::forkOneWorkerForLinux()
+#6 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(1403): Workerman\Worker::forkWorkersForLinux()
+#7 /var/www/node75.webte.fei.stuba.sk/zadanie3/vendor/workerman/workerman/Worker.php(560): Workerman\Worker::forkWorkers()
+#8 /var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php(428): Workerman\Worker::runAll()
+#9 {main}
+2024-04-17 20:57:46 pid:661 worker[none:672] exit with status 64000
+2024-04-17 20:58:00 pid:661 Workerman[wsserver.php] stopping ...
+2024-04-17 20:58:00 pid:661 Workerman[wsserver.php] has been stopped
+2024-04-17 20:58:11 pid:561 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-18 06:07:45 pid:655 Workerman[wsserver.php] stopping ...
+2024-04-18 06:07:45 pid:655 Workerman[wsserver.php] has been stopped
+2024-04-18 06:07:56 pid:564 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-18 06:12:23 pid:655 Workerman[wsserver.php] stopping ...
+2024-04-18 06:12:23 pid:655 Workerman[wsserver.php] has been stopped
+2024-04-18 06:12:35 pid:559 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-18 06:20:43 pid:652 Workerman[wsserver.php] stopping ...
+2024-04-18 06:20:43 pid:652 Workerman[wsserver.php] has been stopped
+2024-04-18 06:20:55 pid:556 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-18 06:27:23 pid:660 Workerman[wsserver.php] stopping ...
+2024-04-18 06:27:24 pid:660 Workerman[wsserver.php] has been stopped
+2024-04-18 06:27:35 pid:558 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-22 11:39:29 pid:661 Workerman[wsserver.php] stopping ...
+2024-04-22 11:39:29 pid:661 Workerman[wsserver.php] has been stopped
+2024-04-22 11:39:40 pid:555 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-22 11:42:07 pid:654 Workerman[wsserver.php] stopping ...
+2024-04-22 11:42:07 pid:654 Workerman[wsserver.php] has been stopped
+2024-04-22 11:44:45 pid:1144 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 11:45:37 pid:1144 Workerman[wsserver.php] stopping ...
+2024-04-22 11:45:37 pid:1144 Workerman[wsserver.php] has been stopped
+2024-04-22 11:57:43 pid:1401 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 11:58:47 pid:1401 Workerman[wsserver.php] stopping ...
+2024-04-22 11:58:47 pid:1401 Workerman[wsserver.php] has been stopped
+2024-04-22 12:03:18 pid:1407 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:04:02 pid:1407 Workerman[wsserver.php] stopping ...
+2024-04-22 12:04:02 pid:1407 Workerman[wsserver.php] has been stopped
+2024-04-22 12:30:24 pid:1482 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:30:43 pid:1482 Workerman[wsserver.php] stopping ...
+2024-04-22 12:30:43 pid:1482 Workerman[wsserver.php] has been stopped
+2024-04-22 12:30:44 pid:1484 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:31:11 pid:1484 Workerman[wsserver.php] stopping ...
+2024-04-22 12:31:11 pid:1484 Workerman[wsserver.php] has been stopped
+2024-04-22 12:31:37 pid:1488 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:36:53 pid:1488 Workerman[wsserver.php] stopping ...
+2024-04-22 12:36:53 pid:1488 Workerman[wsserver.php] has been stopped
+2024-04-22 12:37:20 pid:1496 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:39:06 pid:1496 Workerman[wsserver.php] stopping ...
+2024-04-22 12:39:06 pid:1496 Workerman[wsserver.php] has been stopped
+2024-04-22 12:40:45 pid:1590 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:41:25 pid:1590 Workerman[wsserver.php] stopping ...
+2024-04-22 12:41:25 pid:1590 Workerman[wsserver.php] has been stopped
+2024-04-22 12:42:12 pid:1593 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:42:40 pid:1593 Workerman[wsserver.php] stopping ...
+2024-04-22 12:42:40 pid:1593 Workerman[wsserver.php] has been stopped
+2024-04-22 12:44:29 pid:1599 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 12:45:01 pid:1599 Workerman[wsserver.php] stopping ...
+2024-04-22 12:45:01 pid:1599 Workerman[wsserver.php] has been stopped
+2024-04-22 13:24:52 pid:1680 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:26:06 pid:1680 Workerman[wsserver.php] stopping ...
+2024-04-22 13:26:06 pid:1680 Workerman[wsserver.php] has been stopped
+2024-04-22 13:29:14 pid:1687 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:29:51 pid:1687 Workerman[wsserver.php] stopping ...
+2024-04-22 13:29:51 pid:1687 Workerman[wsserver.php] has been stopped
+2024-04-22 13:32:49 pid:1693 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:33:18 pid:1693 Workerman[wsserver.php] stopping ...
+2024-04-22 13:33:18 pid:1693 Workerman[wsserver.php] has been stopped
+2024-04-22 13:36:21 pid:1697 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:36:34 pid:1697 Workerman[wsserver.php] stopping ...
+2024-04-22 13:36:34 pid:1697 Workerman[wsserver.php] has been stopped
+2024-04-22 13:37:23 pid:1699 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:37:45 pid:1699 Workerman[wsserver.php] stopping ...
+2024-04-22 13:37:45 pid:1699 Workerman[wsserver.php] has been stopped
+2024-04-22 13:38:15 pid:1716 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:38:39 pid:1716 Workerman[wsserver.php] stopping ...
+2024-04-22 13:38:39 pid:1716 Workerman[wsserver.php] has been stopped
+2024-04-22 13:39:41 pid:1778 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:39:51 pid:1778 Workerman[wsserver.php] stopping ...
+2024-04-22 13:39:51 pid:1778 Workerman[wsserver.php] has been stopped
+2024-04-22 13:41:26 pid:1781 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 13:42:47 pid:1781 Workerman[wsserver.php] stopping ...
+2024-04-22 13:42:47 pid:1781 Workerman[wsserver.php] has been stopped
+2024-04-22 14:32:01 pid:1893 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:32:45 pid:1893 Workerman[wsserver.php] stopping ...
+2024-04-22 14:32:45 pid:1893 Workerman[wsserver.php] has been stopped
+2024-04-22 14:34:59 pid:1898 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:36:28 pid:1898 Workerman[wsserver.php] stopping ...
+2024-04-22 14:36:28 pid:1898 Workerman[wsserver.php] has been stopped
+2024-04-22 14:40:52 pid:1951 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:41:30 pid:1951 Workerman[wsserver.php] stopping ...
+2024-04-22 14:41:30 pid:1951 Workerman[wsserver.php] has been stopped
+2024-04-22 14:43:28 pid:1982 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:43:41 pid:1982 Workerman[wsserver.php] stopping ...
+2024-04-22 14:43:41 pid:1982 Workerman[wsserver.php] has been stopped
+2024-04-22 14:47:59 pid:1986 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:48:04 pid:1986 Workerman[wsserver.php] stopping ...
+2024-04-22 14:48:04 pid:1986 Workerman[wsserver.php] has been stopped
+2024-04-22 14:48:18 pid:1988 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:48:30 pid:1988 Workerman[wsserver.php] stopping ...
+2024-04-22 14:48:30 pid:1988 Workerman[wsserver.php] has been stopped
+2024-04-22 14:55:58 pid:1995 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:56:23 pid:1995 Workerman[wsserver.php] stopping ...
+2024-04-22 14:56:23 pid:1995 Workerman[wsserver.php] has been stopped
+2024-04-22 14:59:25 pid:2001 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 14:59:39 pid:2001 Workerman[wsserver.php] stopping ...
+2024-04-22 14:59:39 pid:2001 Workerman[wsserver.php] has been stopped
+2024-04-22 15:01:09 pid:2029 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:01:17 pid:2029 Workerman[wsserver.php] stopping ...
+2024-04-22 15:01:17 pid:2029 Workerman[wsserver.php] has been stopped
+2024-04-22 15:11:50 pid:2090 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:12:31 pid:2090 Workerman[wsserver.php] stopping ...
+2024-04-22 15:12:31 pid:2090 Workerman[wsserver.php] has been stopped
+2024-04-22 15:13:34 pid:2095 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:15:17 pid:2095 Workerman[wsserver.php] stopping ...
+2024-04-22 15:15:17 pid:2095 Workerman[wsserver.php] has been stopped
+2024-04-22 15:15:17 pid:2100 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:16:37 pid:2100 Workerman[wsserver.php] stopping ...
+2024-04-22 15:16:37 pid:2100 Workerman[wsserver.php] has been stopped
+2024-04-22 15:26:03 pid:2118 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:26:15 pid:2118 Workerman[wsserver.php] stopping ...
+2024-04-22 15:26:15 pid:2118 Workerman[wsserver.php] has been stopped
+2024-04-22 15:26:40 pid:2121 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:27:40 pid:2121 Workerman[wsserver.php] stopping ...
+2024-04-22 15:27:40 pid:2121 Workerman[wsserver.php] has been stopped
+2024-04-22 15:28:20 pid:2126 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:29:15 pid:2126 Workerman[wsserver.php] stopping ...
+2024-04-22 15:29:15 pid:2126 Workerman[wsserver.php] has been stopped
+2024-04-22 15:31:27 pid:2132 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:32:28 pid:2132 Workerman[wsserver.php] stopping ...
+2024-04-22 15:32:28 pid:2132 Workerman[wsserver.php] has been stopped
+2024-04-22 15:39:49 pid:2188 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:41:26 pid:2188 Workerman[wsserver.php] stopping ...
+2024-04-22 15:41:26 pid:2188 Workerman[wsserver.php] has been stopped
+2024-04-22 15:41:39 pid:2191 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:43:25 pid:2191 Workerman[wsserver.php] stopping ...
+2024-04-22 15:43:25 pid:2191 Workerman[wsserver.php] has been stopped
+2024-04-22 15:44:20 pid:2197 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:47:37 pid:2197 Workerman[wsserver.php] stopping ...
+2024-04-22 15:47:37 pid:2197 Workerman[wsserver.php] has been stopped
+2024-04-22 15:47:38 pid:2204 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:47:48 pid:2204 Workerman[wsserver.php] stopping ...
+2024-04-22 15:47:48 pid:2204 Workerman[wsserver.php] has been stopped
+2024-04-22 15:48:27 pid:2208 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:48:35 pid:2208 Workerman[wsserver.php] stopping ...
+2024-04-22 15:48:35 pid:2208 Workerman[wsserver.php] has been stopped
+2024-04-22 15:50:51 pid:2213 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:51:24 pid:2213 Workerman[wsserver.php] stopping ...
+2024-04-22 15:51:24 pid:2213 Workerman[wsserver.php] has been stopped
+2024-04-22 15:52:48 pid:2219 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:55:08 pid:2219 Workerman[wsserver.php] stopping ...
+2024-04-22 15:55:08 pid:2219 Workerman[wsserver.php] has been stopped
+2024-04-22 15:55:08 pid:2223 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:56:18 pid:2223 Workerman[wsserver.php] stopping ...
+2024-04-22 15:56:18 pid:2223 Workerman[wsserver.php] has been stopped
+2024-04-22 15:56:19 pid:2227 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:56:27 pid:2227 Workerman[wsserver.php] stopping ...
+2024-04-22 15:56:27 pid:2227 Workerman[wsserver.php] has been stopped
+2024-04-22 15:58:42 pid:2231 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 15:58:53 pid:2231 Workerman[wsserver.php] stopping ...
+2024-04-22 15:58:53 pid:2231 Workerman[wsserver.php] has been stopped
+2024-04-22 15:59:27 pid:2235 Workerman[wsserver.php] start in DEBUG mode
+2024-04-22 16:00:45 pid:2235 Workerman[wsserver.php] stopping ...
+2024-04-22 16:00:45 pid:2235 Workerman[wsserver.php] has been stopped
+2024-04-22 16:07:16 pid:569 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-23 15:12:28 pid:661 Workerman[wsserver.php] stopping ...
+2024-04-23 15:12:28 pid:661 Workerman[wsserver.php] has been stopped
+2024-04-23 15:12:40 pid:563 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-23 16:03:55 pid:671 Workerman[wsserver.php] stopping ...
+2024-04-23 16:03:55 pid:671 Workerman[wsserver.php] has been stopped
+2024-04-23 16:04:06 pid:576 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-23 16:22:09 pid:654 Workerman[wsserver.php] stopping ...
+2024-04-23 16:22:09 pid:654 Workerman[wsserver.php] has been stopped
+2024-04-23 16:22:23 pid:567 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-23 19:14:07 pid:651 Workerman[wsserver.php] stopping ...
+2024-04-23 19:14:07 pid:651 Workerman[wsserver.php] has been stopped
+2024-04-23 19:14:18 pid:554 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-23 20:34:58 pid:664 Workerman[wsserver.php] stopping ...
+2024-04-23 20:34:58 pid:664 Workerman[wsserver.php] has been stopped
+2024-04-23 20:35:09 pid:555 Workerman[/var/www/node75.webte.fei.stuba.sk/zadanie3/wsserver.php] start in DAEMON mode
+2024-04-24 10:20:52 pid:655 Workerman[wsserver.php] stopping ...
+2024-04-24 10:20:52 pid:655 Workerman[wsserver.php] has been stopped
+2024-04-24 10:32:54 pid:1 Workerman[wsserver.php] start in DEBUG mode
